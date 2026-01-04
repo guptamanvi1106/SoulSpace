@@ -1,0 +1,45 @@
+/* Main App CSS - Tailwind handles most styling */
+
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Smooth animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Utility classes for animations */
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Custom scrollbar styling for webkit browsers */
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #a78bce, #c4b5d4);
+}
+
+/* Image loading placeholder */
+img {
+  background: linear-gradient(90deg, #f0ecf5 0%, #e8d7f1 50%, #f0ecf5 100%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
